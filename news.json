@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-03 02:00 PM UTC",
+  "updated": "2026-12-04 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Car crash leaves over 1,200 customers without power in Kootenai County",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/over-1200-customers-without-power-kootenai-county/293-f98d0ca1-6a62-4316-ac2e-b7337399606d",
+      "published": "2026-12-04T04:44:25+00:00",
+      "time_ago": "9h ago"
+    },
+    {
+      "headline": "Officers pull stuck buck out of North Idaho swimming pool",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/officers-pull-stuck-buck-out-of-north-idaho-swimming-pool/293-82750e47-823b-434b-af19-e68446a9001f",
+      "published": "2026-12-03T18:38:31+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "Idaho Attorney General sues TikTok for allegedly harming children, violating state law",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/idaho-sues-tiktok-allegedly-harming-children-violating-state-law/277-c203f719-e916-44c8-9681-ff15a21b2a08",
+      "published": "2026-12-03T17:58:16+00:00",
+      "time_ago": "20h ago"
+    },
+    {
+      "headline": "Idaho Department of Insurance releases review of school benefit trust's $13 million shortfall",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/idaho-department-insurance-releases-review-school-benefit-trusts-13-million-shortfall/277-dbeee716-bca7-4990-9496-9a4bd3610434",
+      "published": "2026-12-03T15:47:01+00:00",
+      "time_ago": "22h ago"
+    },
     {
       "headline": "Trial for Idaho mother charged in twin toddlers' deaths delayed",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/trial-idaho-mother-charged-twin-toddlers-death-delayed-andrea-shaw/277-08b2244a-f8a6-44de-810a-69fc14f8d096",
       "published": "2026-12-03T01:07:16+00:00",
-      "time_ago": "12h ago"
-    },
-    {
-      "headline": "Idaho DMV to launch new digital titling enhancements",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-dmv-new-digital-titling/293-b6521e15-6761-4be6-883b-6a376e5c18ff",
-      "published": "2026-12-02T20:33:05+00:00",
-      "time_ago": "17h ago"
-    },
-    {
-      "headline": "Parents demand transparency as questions remain over Nampa's Brabeion Academy founder's departure, financial investigation",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/brabeion-academy-board-members-vote-revise-employee-personnel-agreements/277-4e1aed65-fd66-4106-b7bc-1fa25cf3cc2e",
-      "published": "2026-12-02T20:19:13+00:00",
-      "time_ago": "17h ago"
-    },
-    {
-      "headline": "Kingston remains identified after 8 year investigation",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/kingston-remains-identified-after-8-year-investigation/293-8d4e2678-c5aa-42d0-b8af-06aa88bad77e",
-      "published": "2026-12-02T19:01:44+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Plans for downtown Post Falls advance",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/plans-for-downtown-post-falls-advance/293-e4bc162d-be57-48bc-a78b-df7413c0d2e0",
-      "published": "2026-12-02T18:56:33+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "1d ago"
     }
   ]
 }
