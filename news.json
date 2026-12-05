@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-04 02:00 PM UTC",
+  "updated": "2026-12-05 02:00 PM UTC",
   "headlines": [
     {
-      "headline": "Car crash leaves over 1,200 customers without power in Kootenai County",
+      "headline": "Idaho farmer looks to El Ni\u00f1o winter with uncertainty after dry summer",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/over-1200-customers-without-power-kootenai-county/293-f98d0ca1-6a62-4316-ac2e-b7337399606d",
-      "published": "2026-12-04T04:44:25+00:00",
-      "time_ago": "9h ago"
+      "link": "https://www.krem.com/article/tech/science/environment/environment-northwest/idaho-farmer-looks-el-nio-winter-uncertainty-dry-summer/277-3eb083b3-59a9-42e2-a0d4-75fcf8298a97",
+      "published": "2026-12-05T00:07:31+00:00",
+      "time_ago": "13h ago"
     },
     {
-      "headline": "Officers pull stuck buck out of North Idaho swimming pool",
+      "headline": "Festival of Trees showcases community spirit, holiday magic",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/officers-pull-stuck-buck-out-of-north-idaho-swimming-pool/293-82750e47-823b-434b-af19-e68446a9001f",
-      "published": "2026-12-03T18:38:31+00:00",
+      "link": "https://www.krem.com/article/life/holidays/festival-of-trees-showcases-community-spirit-holiday-magic/293-80a2a439-aabc-4cca-81fe-06cf68aa8f19",
+      "published": "2026-12-04T21:39:03+00:00",
+      "time_ago": "16h ago"
+    },
+    {
+      "headline": "Eagle Watch set on Saturday at Higgens Point",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/eagle-watch-set-on-saturday-at-higgens-point/293-c05f9f5e-aed6-440e-88d6-5aadada71fea",
+      "published": "2026-12-04T21:24:32+00:00",
+      "time_ago": "16h ago"
+    },
+    {
+      "headline": "Democrat Katie Murray wins Shoshone County assessor's race following recount",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/democrat-katie-murray-wins-shoshone-county-assessors-race-following-recount/293-07aceaf7-1bd2-4ea8-a574-27e8d6947868",
+      "published": "2026-12-04T18:49:07+00:00",
       "time_ago": "19h ago"
     },
     {
-      "headline": "Idaho Attorney General sues TikTok for allegedly harming children, violating state law",
+      "headline": "Sandpoint council approves historic preservation code",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-sues-tiktok-allegedly-harming-children-violating-state-law/277-c203f719-e916-44c8-9681-ff15a21b2a08",
-      "published": "2026-12-03T17:58:16+00:00",
-      "time_ago": "20h ago"
-    },
-    {
-      "headline": "Idaho Department of Insurance releases review of school benefit trust's $13 million shortfall",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-department-insurance-releases-review-school-benefit-trusts-13-million-shortfall/277-dbeee716-bca7-4990-9496-9a4bd3610434",
-      "published": "2026-12-03T15:47:01+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "headline": "Trial for Idaho mother charged in twin toddlers' deaths delayed",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/trial-idaho-mother-charged-twin-toddlers-death-delayed-andrea-shaw/277-08b2244a-f8a6-44de-810a-69fc14f8d096",
-      "published": "2026-12-03T01:07:16+00:00",
-      "time_ago": "1d ago"
+      "link": "https://www.krem.com/article/news/local/idaho/sandpoint-council-approves-historic-preservation-code/293-10dc7332-8cf2-4cb9-9f5c-9f11bf39b34c",
+      "published": "2026-12-04T18:43:56+00:00",
+      "time_ago": "19h ago"
     }
   ]
 }
