@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-05 02:00 PM UTC",
+  "updated": "2026-12-06 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Car crash leaves over 1,200 customers without power in Kootenai County",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/over-1200-customers-without-power-kootenai-county/293-f98d0ca1-6a62-4316-ac2e-b7337399606d",
+      "published": "2026-12-05T18:17:15+00:00",
+      "time_ago": "19h ago"
+    },
     {
       "headline": "Idaho farmer looks to El Ni\u00f1o winter with uncertainty after dry summer",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/tech/science/environment/environment-northwest/idaho-farmer-looks-el-nio-winter-uncertainty-dry-summer/277-3eb083b3-59a9-42e2-a0d4-75fcf8298a97",
       "published": "2026-12-05T00:07:31+00:00",
-      "time_ago": "13h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Festival of Trees showcases community spirit, holiday magic",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/life/holidays/festival-of-trees-showcases-community-spirit-holiday-magic/293-80a2a439-aabc-4cca-81fe-06cf68aa8f19",
       "published": "2026-12-04T21:39:03+00:00",
-      "time_ago": "16h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Eagle Watch set on Saturday at Higgens Point",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/eagle-watch-set-on-saturday-at-higgens-point/293-c05f9f5e-aed6-440e-88d6-5aadada71fea",
       "published": "2026-12-04T21:24:32+00:00",
-      "time_ago": "16h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Democrat Katie Murray wins Shoshone County assessor's race following recount",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/democrat-katie-murray-wins-shoshone-county-assessors-race-following-recount/293-07aceaf7-1bd2-4ea8-a574-27e8d6947868",
       "published": "2026-12-04T18:49:07+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "headline": "Sandpoint council approves historic preservation code",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/sandpoint-council-approves-historic-preservation-code/293-10dc7332-8cf2-4cb9-9f5c-9f11bf39b34c",
-      "published": "2026-12-04T18:43:56+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "1d ago"
     }
   ]
 }
