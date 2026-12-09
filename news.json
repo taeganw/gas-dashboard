@@ -1,40 +1,40 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-08 02:00 PM UTC",
+  "updated": "2026-12-09 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Montana man pleads guilty in 2025 Shoshone County vehicular manslaughter case",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/crime/montana-man-pleads-guilty-2025-shoshone-county-vehicular-manslaughter/293-da033e77-1c5b-4164-8590-56c4d32d6094",
+      "published": "2026-12-08T18:46:26+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "Inmate accused of killing fellow prisoner at Idaho correctional facility, court records show",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/idaho-inmate-charged-murder-following-death-fellow-prisoner/277-c7e27070-c0f4-4f02-b4a5-c900241b3825",
+      "published": "2026-12-08T14:05:09+00:00",
+      "time_ago": "23h ago"
+    },
     {
       "headline": "Why Idaho's attorney general is opposing proposed federal gambling rule changes",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/idaho-attorney-general-joins-43-states-fight-against-federal-sports-betting-expansion/277-7087c9ef-f433-4555-9fcb-b9a8f0a069a6",
       "published": "2026-12-07T14:13:19+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Idaho families warned about phone scam targeting loved ones of people in jail",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/idaho-families-warned-phone-scam-targeting-loved-ones-people-in-jail/277-9a9a8059-95ee-4f1e-becc-6af18e9038cc",
       "published": "2026-12-07T14:12:38+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Car crash leaves over 1,200 customers without power in Kootenai County",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/over-1200-customers-without-power-kootenai-county/293-f98d0ca1-6a62-4316-ac2e-b7337399606d",
       "published": "2026-12-05T18:17:15+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "headline": "Idaho farmer looks to El Ni\u00f1o winter with uncertainty after dry summer",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/tech/science/environment/environment-northwest/idaho-farmer-looks-el-nio-winter-uncertainty-dry-summer/277-3eb083b3-59a9-42e2-a0d4-75fcf8298a97",
-      "published": "2026-12-05T00:07:31+00:00",
-      "time_ago": "3d ago"
-    },
-    {
-      "headline": "Festival of Trees showcases community spirit, holiday magic",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/life/holidays/festival-of-trees-showcases-community-spirit-holiday-magic/293-80a2a439-aabc-4cca-81fe-06cf68aa8f19",
-      "published": "2026-12-04T21:39:03+00:00",
       "time_ago": "3d ago"
     }
   ]
