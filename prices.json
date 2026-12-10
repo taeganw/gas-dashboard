@@ -1,56 +1,56 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-11-24 02:00 PM UTC",
+  "updated": "2026-12-10 02:00 PM UTC",
   "stations": [
     {
-      "name": "Ross Point Market",
-      "address": "310 S Ross Point Rd, Post Falls",
-      "price": 3.09,
-      "formatted_price": "$3.09",
-      "distance": 2.1
+      "name": "Amerimart",
+      "address": "7035 W Seltice Way, Post Falls",
+      "price": 2.3,
+      "formatted_price": "$2.30",
+      "distance": 5.0
     },
     {
-      "name": "Costco",
-      "address": "355 E Neider Ave, Coeur d'Alene",
-      "price": 3.25,
-      "formatted_price": "$3.25",
-      "distance": 7.1
-    },
-    {
-      "name": "Walmart",
-      "address": "3050 E Mullan Ave, Post Falls",
-      "price": 3.25,
-      "formatted_price": "$3.25",
-      "distance": 1.4
-    },
-    {
-      "name": "A & D Mini Mart",
-      "address": "356 E Appleway Ave, Coeur d'Alene",
-      "price": 3.33,
-      "formatted_price": "$3.33",
-      "distance": 7.3
-    },
-    {
-      "name": "76",
-      "address": "770 N ID-41, Post Falls",
-      "price": 3.35,
-      "formatted_price": "$3.35",
-      "distance": 2.0
-    },
-    {
-      "name": "Handy Mart",
-      "address": "312 N Spokane St, Post Falls",
-      "price": 3.35,
-      "formatted_price": "$3.35",
-      "distance": 0.9
+      "name": "A-1 Smoke Shop",
+      "address": "7200 W Seltice Way, Post Falls",
+      "price": 2.3,
+      "formatted_price": "$2.30",
+      "distance": 5.0
     },
     {
       "name": "Maverik",
-      "address": "847 North Highway 41, Post Falls",
-      "price": 3.35,
-      "formatted_price": "$3.35",
-      "distance": 1.9
+      "address": "5992 W Point Parkway, Post Falls",
+      "price": 2.39,
+      "formatted_price": "$2.39",
+      "distance": 4.5
+    },
+    {
+      "name": "Circle K",
+      "address": "70 N Beck Rd, Post Falls",
+      "price": 2.39,
+      "formatted_price": "$2.39",
+      "distance": 4.2
+    },
+    {
+      "name": "Flying J",
+      "address": "3636 W 5th Ave, Post Falls",
+      "price": 2.41,
+      "formatted_price": "$2.41",
+      "distance": 2.9
+    },
+    {
+      "name": "Love's Travel Stop",
+      "address": "4208 W Expo Pkwy, Post Falls",
+      "price": 2.48,
+      "formatted_price": "$2.48",
+      "distance": 3.3
+    },
+    {
+      "name": "7-Eleven",
+      "address": "768 N Pleasant View Rd, Post Falls",
+      "price": 2.48,
+      "formatted_price": "$2.48",
+      "distance": 3.1
     }
   ]
 }

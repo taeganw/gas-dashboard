@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-09 02:00 PM UTC",
+  "updated": "2026-12-10 02:00 PM UTC",
   "headlines": [
     {
-      "headline": "Montana man pleads guilty in 2025 Shoshone County vehicular manslaughter case",
+      "headline": "Traffic Impact Alert: Westbound I-90 on-ramp at Cataldo Interchange closed Dec. 15-16",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/crime/montana-man-pleads-guilty-2025-shoshone-county-vehicular-manslaughter/293-da033e77-1c5b-4164-8590-56c4d32d6094",
-      "published": "2026-12-08T18:46:26+00:00",
+      "link": "https://www.krem.com/article/news/local/idaho/traffic-impact-alert-westbound-i-90-on-ramp-at-cataldo-interchange-closed-dec-15-16/293-55240c4c-02e5-4c6b-ac9c-f6ad871559c1",
+      "published": "2026-12-09T23:24:06+00:00",
+      "time_ago": "14h ago"
+    },
+    {
+      "headline": "Lift station replacement project moves forward",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/lift-station-replacement-project-moves-forward/293-fd7c6b2a-c270-401e-9865-d67ad0070473",
+      "published": "2026-12-09T19:08:46+00:00",
+      "time_ago": "18h ago"
+    },
+    {
+      "headline": "Survival of coastal brown pelicans deviated to Lake Coeur d\u2019Alene questionable",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/survival-coastal-brown-pelicans-lake-coeur-dalene-questionable/293-a22bf3c7-7b76-46e6-816f-7872cc05b275",
+      "published": "2026-12-09T18:49:29+00:00",
       "time_ago": "19h ago"
     },
     {
-      "headline": "Inmate accused of killing fellow prisoner at Idaho correctional facility, court records show",
+      "headline": "Kootenai County finalizes law enforcement contract with Hayden",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-inmate-charged-murder-following-death-fellow-prisoner/277-c7e27070-c0f4-4f02-b4a5-c900241b3825",
-      "published": "2026-12-08T14:05:09+00:00",
-      "time_ago": "23h ago"
+      "link": "https://www.krem.com/article/news/local/idaho/kootenai-county-finalizes-law-enforcement-contract-hayden/293-83cd3889-ea96-4245-b418-5ef91923a926",
+      "published": "2026-12-09T18:41:13+00:00",
+      "time_ago": "19h ago"
     },
     {
-      "headline": "Why Idaho's attorney general is opposing proposed federal gambling rule changes",
+      "headline": "Rathdrum police investigating Lakeland Joint School District bus incident",
       "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-attorney-general-joins-43-states-fight-against-federal-sports-betting-expansion/277-7087c9ef-f433-4555-9fcb-b9a8f0a069a6",
-      "published": "2026-12-07T14:13:19+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "headline": "Idaho families warned about phone scam targeting loved ones of people in jail",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/idaho-families-warned-phone-scam-targeting-loved-ones-people-in-jail/277-9a9a8059-95ee-4f1e-becc-6af18e9038cc",
-      "published": "2026-12-07T14:12:38+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "headline": "Car crash leaves over 1,200 customers without power in Kootenai County",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/over-1200-customers-without-power-kootenai-county/293-f98d0ca1-6a62-4316-ac2e-b7337399606d",
-      "published": "2026-12-05T18:17:15+00:00",
-      "time_ago": "3d ago"
+      "link": "https://www.krem.com/article/news/local/idaho/rathdrum-police-investigating-lakeland-school-district-bus-incident/293-09ceb65c-2e96-4423-a52c-2e78dfacc5f8",
+      "published": "2026-12-09T18:10:34+00:00",
+      "time_ago": "19h ago"
     }
   ]
 }
