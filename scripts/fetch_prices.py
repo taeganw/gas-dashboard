@@ -77,7 +77,13 @@ async def fetch_zipcode(gb, zipcode):
     if "error" in response or "errors" in response:
         print(f"GasBuddy API error for {zipcode}: {response}", file=sys.stderr)
         return []
-    return response["data"]["locationBySearchTerm"]["stations"]["results"][:LOOKUP_LIMIT]
+    # Some zipcodes (e.g. PO-box-only 83816) resolve to locationBySearchTerm=None;
+    # skip them instead of failing the whole refresh.
+    location = (response.get("data") or {}).get("locationBySearchTerm") or {}
+    results = (location.get("stations") or {}).get("results") or []
+    if not results:
+        print(f"GasBuddy returned no stations for {zipcode}", file=sys.stderr)
+    return results[:LOOKUP_LIMIT]
 
 
 async def fetch_stations():
