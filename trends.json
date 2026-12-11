@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 02:00 PM UTC",
+  "updated": "2026-12-11 02:00 PM UTC",
   "current_price": 2.3,
   "trends": [
     {
@@ -13,10 +13,10 @@
     {
       "label": "This Month",
       "available": true,
-      "compare_date": "2026-11-10",
-      "compare_price": 3.65,
-      "diff": -1.35,
-      "pct": -36.986301369863014
+      "compare_date": "2026-11-11",
+      "compare_price": 3.64,
+      "diff": -1.3400000000000003,
+      "pct": -36.813186813186825
     },
     {
       "label": "This Year",
