@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-11 02:00 PM UTC",
+  "updated": "2026-12-12 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Two North Idaho ski resorts set to open this weekend",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/two-north-idaho-ski-resorts-set-to-open-this-weekend/293-ffebfccc-1afe-4c1a-8bee-d15495c78e10",
+      "published": "2026-12-11T23:58:39+00:00",
+      "time_ago": "14h ago"
+    },
+    {
+      "headline": "Sandpoint High School welding student takes on project for local veterans",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/sandpoint-high-school-welding-student-takes-on-project-for-local-veterans/293-c3a1f032-e6ff-48f1-a656-3b9708e54fed",
+      "published": "2026-12-11T22:24:04+00:00",
+      "time_ago": "15h ago"
+    },
     {
       "headline": "Hearing for former IDFG commissioner pushed to January after judge voluntarily resigns",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/hearing-former-idfg-commissioner-pushed-january-after-judge-voluntarily-resigns/277-cc13fed0-ad34-491e-befa-44a25fff11dc",
       "published": "2026-12-10T23:14:46+00:00",
-      "time_ago": "14h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Baby delivery: ITD snowplow driver clears path for ambulance carrying newborn through snowstorm",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/itd-snowplow-driver-clears-path-ambulance-carrying-newborn-through-snowstorm/277-dc51422f-c7dc-4b45-b401-a876d5b7cf71",
       "published": "2026-12-10T23:13:31+00:00",
-      "time_ago": "14h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "'Simply did not happen': Rathdrum Police, Lakeland Joint School District say video proves bus incident was a lie",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/simply-did-not-happen-rathdrum-police-lakeland-joint-school-district-say-video-proves-bus-incident-was-a-lie/293-fa461066-9caa-42f6-8919-bd1bd54fff54",
       "published": "2026-12-10T22:20:31+00:00",
-      "time_ago": "15h ago"
-    },
-    {
-      "headline": "Cataldo bridge project on I-90 nears completion",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/cataldo-bridge-project-on-i-90-nears-completion/293-efcc6a42-0c06-455f-b880-bd87afbc7367",
-      "published": "2026-12-10T19:29:26+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Nearly 34,000 acres of working forestland near Washington border now protected",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/nearly-34000-acres-of-working-forestland-near-washington-border-now-protected/293-1a07fda6-4514-4b62-a35b-eefa5a73ccca",
-      "published": "2026-12-10T19:18:56+00:00",
-      "time_ago": "18h ago"
+      "time_ago": "1d ago"
     }
   ]
 }
