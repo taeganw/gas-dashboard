@@ -1,14 +1,21 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-12 02:00 PM UTC",
+  "updated": "2026-12-13 02:00 PM UTC",
   "stations": [
     {
       "name": "A-1 Smoke Shop",
       "address": "7200 W Seltice Way, Post Falls",
+      "price": 2.15,
+      "formatted_price": "$2.15",
+      "distance": 5.0
+    },
+    {
+      "name": "Liberty",
+      "address": "6902 W Seltice Way, Post Falls",
       "price": 2.21,
       "formatted_price": "$2.21",
-      "distance": 5.0
+      "distance": 4.9
     },
     {
       "name": "Amerimart",
@@ -25,13 +32,6 @@
       "distance": 4.5
     },
     {
-      "name": "Circle K",
-      "address": "70 N Beck Rd, Post Falls",
-      "price": 2.3,
-      "formatted_price": "$2.30",
-      "distance": 4.2
-    },
-    {
       "name": "7-Eleven",
       "address": "768 N Pleasant View Rd, Post Falls",
       "price": 2.32,
@@ -39,18 +39,18 @@
       "distance": 3.1
     },
     {
-      "name": "Costco",
-      "address": "355 E Neider Ave, Coeur d'Alene",
-      "price": 2.39,
-      "formatted_price": "$2.39",
-      "distance": 7.1
-    },
-    {
       "name": "Walmart",
       "address": "3050 E Mullan Ave, Post Falls",
-      "price": 2.41,
-      "formatted_price": "$2.41",
+      "price": 2.32,
+      "formatted_price": "$2.32",
       "distance": 1.4
+    },
+    {
+      "name": "Flying J",
+      "address": "3636 W 5th Ave, Post Falls",
+      "price": 2.32,
+      "formatted_price": "$2.32",
+      "distance": 2.9
     }
   ]
 }
