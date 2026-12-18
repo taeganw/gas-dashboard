@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-17 02:00 PM UTC",
+  "updated": "2026-12-18 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "'Individual tragedy': IDFG will not rescue brown pelicans stranded in Coeur d'Alene",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/individual-tragedy-idfg-will-not-rescue-brown-pelicans-stranded-in-coeur-dalene/293-d260cdde-cf6e-4c6a-a9fa-09815dd0ceac",
+      "published": "2026-12-18T01:26:03+00:00",
+      "time_ago": "12h ago"
+    },
+    {
+      "headline": "Cd'A police, Les Schwab deliver toys to Kootenai Health pediatric unit",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/cda-police-les-schwab-deliver-toys-to-kootenai-health-pediatric-unit/293-3961b85b-5aeb-44d5-9706-4bb21291dacd",
+      "published": "2026-12-17T18:49:53+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "'Do you know where your kids are?': ISP, North Idaho DUI Task Force warn parents of dangerous teen parties",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/isp-warn-parents-dangerous-teen-parties/293-28342efd-49b1-4e30-886f-9008bcc46175",
+      "published": "2026-12-17T17:34:38+00:00",
+      "time_ago": "20h ago"
+    },
     {
       "headline": "City of Lewiston and two other parties agreed to settle claims over the 2023 High Reservoir rupture",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/city-of-lewiston-update-2023-high-reservoir-rupture-settlement/293-c517e9cb-d3f2-43ba-a79e-30cfc8a59769",
       "published": "2026-12-17T01:43:41+00:00",
-      "time_ago": "12h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "\u2018They slapped us\u2019: Coeur d'Alene officials fear housing laws snub oversight",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/they-slapped-us-coeur-dalene-officials-fear-housing-laws-snub-oversight/293-d27282a4-411f-4b88-b4a5-2af32161df45",
       "published": "2026-12-16T19:22:20+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Johnson Mill River Park amenities are getting an upgrade",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/more-parking-expected-at-johnson-mill-river-park/293-f6928941-5b66-4bac-a0b0-d363addf6c29",
-      "published": "2026-12-16T19:15:42+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Kootenai Elementary's 'Collection for a Cause' feeds families",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/kootenai-elementarys-collection-for-a-cause-feeds-families/293-8fd3c4c3-9e08-45f8-be1a-e3dde53276e9",
-      "published": "2026-12-16T19:13:13+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "MissSnowItAll, Dolly Plowton, Sled Zepplin: ITD announces winners of annual Name a Snowplow contest",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/itd-winners-annual-name-a-snowplow-contest/293-c2175829-244a-4a02-b1d2-b42d28098c7a",
-      "published": "2026-12-16T18:47:58+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "1d ago"
     }
   ]
 }
