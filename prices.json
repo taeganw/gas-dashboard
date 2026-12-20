@@ -1,7 +1,7 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-19 02:00 PM UTC",
+  "updated": "2026-12-20 02:00 PM UTC",
   "stations": [
     {
       "name": "Costco",
@@ -11,6 +11,13 @@
       "distance": 7.1
     },
     {
+      "name": "Fred Meyer",
+      "address": "560 W Kathleen Ave, Coeur d'Alene",
+      "price": 2.59,
+      "formatted_price": "$2.59",
+      "distance": 6.6
+    },
+    {
       "name": "Safeway",
       "address": "121 W Neider Ave, Coeur d'Alene",
       "price": 2.59,
@@ -18,11 +25,11 @@
       "distance": 7.0
     },
     {
-      "name": "Local Market Post Falls-Chevro",
-      "address": "4092 E Bogie Drive, Post Falls",
+      "name": "Ross Point Market",
+      "address": "310 S Ross Point Rd, Post Falls",
       "price": 2.59,
       "formatted_price": "$2.59",
-      "distance": 2.2
+      "distance": 2.1
     },
     {
       "name": "Walmart",
@@ -32,11 +39,11 @@
       "distance": 1.4
     },
     {
-      "name": "Jifi Stop",
-      "address": "7785 W Lancaster Rd, Rathdrum",
+      "name": "Flying J",
+      "address": "3636 W 5th Ave, Post Falls",
       "price": 2.59,
       "formatted_price": "$2.59",
-      "distance": 5.2
+      "distance": 2.9
     },
     {
       "name": "Amerimart",
@@ -44,13 +51,6 @@
       "price": 2.61,
       "formatted_price": "$2.61",
       "distance": 5.0
-    },
-    {
-      "name": "Liberty",
-      "address": "6902 W Seltice Way, Post Falls",
-      "price": 2.61,
-      "formatted_price": "$2.61",
-      "distance": 4.9
     }
   ]
 }
