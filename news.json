@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-21 02:00 PM UTC",
+  "updated": "2026-12-22 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "AAA expects nearly 700,000 Idahoans to travel for the holidays",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/aaa-expects-nearly-700000-idahoans-travel-the-holidays/277-df4ad67d-cce2-450a-803c-7cccaeb9838a",
+      "published": "2026-12-21T14:22:17+00:00",
+      "time_ago": "23h ago"
+    },
     {
       "headline": "Brown pelican petition takes flight",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/brown-pelican-petition-takes-flight/293-44052298-885c-40c3-8c43-3e2e626989ad",
       "published": "2026-12-19T19:02:12+00:00",
-      "time_ago": "1d ago"
+      "time_ago": "2d ago"
     },
     {
       "headline": "IDFG: Moose illegally killed, left to waste near Blanchard, Idaho",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/idfg-moose-illegally-killed-left-to-waste-near-blanchard-idaho/293-89966dff-a47f-436b-83bb-796ed5517ac0",
       "published": "2026-12-19T00:50:45+00:00",
-      "time_ago": "2d ago"
+      "time_ago": "3d ago"
     },
     {
       "headline": "Boise man sentenced to life in prison in hotel death he called assisted suicide",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/crime/boise-man-sentenced-life-prison-death-claimed-assisted-suicide/277-a96ba09e-57bd-421d-8eb4-981d4abd4db6",
       "published": "2026-12-18T20:46:55+00:00",
-      "time_ago": "2d ago"
+      "time_ago": "3d ago"
     },
     {
       "headline": "Coeur d'Alene changing snow removal tactics",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/coeur-dalene-changing-snow-removal-tactics/293-798562a3-9626-41e0-a9d4-37b47f508383",
       "published": "2026-12-18T18:19:08+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "headline": "ITD snowplow damaged in I-90 crash near Lookout Pass",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/itd-snowplow-damaged-crash-lookout-pass/293-a1321465-064d-4826-a90b-1c48e7663a79",
-      "published": "2026-12-18T18:18:06+00:00",
-      "time_ago": "2d ago"
+      "time_ago": "3d ago"
     }
   ]
 }
