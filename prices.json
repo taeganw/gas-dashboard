@@ -1,35 +1,28 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-23 02:00 PM UTC",
+  "updated": "2026-12-24 02:00 PM UTC",
   "stations": [
-    {
-      "name": "Walmart",
-      "address": "3050 E Mullan Ave, Post Falls",
-      "price": 2.59,
-      "formatted_price": "$2.59",
-      "distance": 1.4
-    },
     {
       "name": "Costco",
       "address": "355 E Neider Ave, Coeur d'Alene",
-      "price": 2.65,
-      "formatted_price": "$2.65",
+      "price": 2.73,
+      "formatted_price": "$2.73",
       "distance": 7.1
     },
     {
-      "name": "Conoco",
-      "address": "2503 N ID-41, Post Falls",
-      "price": 2.79,
-      "formatted_price": "$2.79",
-      "distance": 2.0
+      "name": "Walmart",
+      "address": "3050 E Mullan Ave, Post Falls",
+      "price": 2.73,
+      "formatted_price": "$2.73",
+      "distance": 1.4
     },
     {
-      "name": "Phillips 66",
-      "address": "6308 W Lancaster Road, Rathdrum",
-      "price": 2.79,
-      "formatted_price": "$2.79",
-      "distance": 5.5
+      "name": "Maverik",
+      "address": "5525 North Government Way, Coeur d'Alene",
+      "price": 2.84,
+      "formatted_price": "$2.84",
+      "distance": 6.9
     },
     {
       "name": "Liberty",
@@ -44,6 +37,13 @@
       "price": 2.85,
       "formatted_price": "$2.85",
       "distance": 7.9
+    },
+    {
+      "name": "Jifi Stop",
+      "address": "7785 W Lancaster Rd, Rathdrum",
+      "price": 2.87,
+      "formatted_price": "$2.87",
+      "distance": 5.2
     },
     {
       "name": "76",

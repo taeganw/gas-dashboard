@@ -1,40 +1,40 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-23 02:00 PM UTC",
+  "updated": "2026-12-24 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Commissioners unanimously appoint Jacobs as Shoshone County prosecutor",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/commissioners-unanimously-appoint-jacobs-as-shoshone-county-prosecutor/293-8e65861f-1a41-4887-877d-d65639b5c719",
+      "published": "2026-12-24T00:20:01+00:00",
+      "time_ago": "13h ago"
+    },
+    {
+      "headline": "Panhandle Health District to open breast Milk Drop in Hayden in January",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/milk-bank-donation-happening-hayden-january/293-0cfa0c06-e197-457e-a2f5-81fb33d630f6",
+      "published": "2026-12-24T00:19:00+00:00",
+      "time_ago": "13h ago"
+    },
     {
       "headline": "Post Falls pastor charged with poaching",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/post-falls-pastor-charged-with-poaching/293-77fbb51b-2fd5-4727-9091-3cafec096a09",
       "published": "2026-12-23T01:38:06+00:00",
-      "time_ago": "12h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "IDFG: 16 elk hit by train near Hauser",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/idfg-16-elk-hit-by-train-near-hauser/293-25a19948-e046-45b2-997d-57e3f6b41905",
       "published": "2026-12-23T01:24:13+00:00",
-      "time_ago": "12h ago"
+      "time_ago": "1d ago"
     },
     {
       "headline": "Signs at Sandpoint City Beach entrance removed after second failed appeal",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/signs-sandpoint-city-beach-removed/293-7b65cb6b-6349-439a-ba7e-3fedbc3296d8",
       "published": "2026-12-22T18:21:56+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "headline": "More pelicans stranded on Lake Coeur d'Alene die, despite civilian rescue efforts",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/more-pelicans-stranded-on-lake-coeur-dalene-die-despite-civilian-rescue-efforts/293-34f564ea-04e2-47bb-a22e-c85da4a7d1a6",
-      "published": "2026-12-22T18:20:19+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "headline": "AAA expects nearly 700,000 Idahoans to travel for the holidays",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/aaa-expects-nearly-700000-idahoans-travel-the-holidays/277-df4ad67d-cce2-450a-803c-7cccaeb9838a",
-      "published": "2026-12-21T14:22:17+00:00",
       "time_ago": "1d ago"
     }
   ]
