@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-24 02:00 PM UTC",
+  "updated": "2026-12-25 02:00 PM UTC",
   "current_price": 2.73,
   "trends": [
     {
       "label": "This Week",
       "available": true,
-      "compare_date": "2026-12-17",
-      "compare_price": 2.49,
-      "diff": 0.23999999999999977,
-      "pct": 9.63855421686746
+      "compare_date": "2026-12-18",
+      "compare_price": 2.55,
+      "diff": 0.18000000000000016,
+      "pct": 7.058823529411772
     },
     {
       "label": "This Month",

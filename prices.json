@@ -1,7 +1,7 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-24 02:00 PM UTC",
+  "updated": "2026-12-25 02:00 PM UTC",
   "stations": [
     {
       "name": "Costco",
@@ -9,6 +9,13 @@
       "price": 2.73,
       "formatted_price": "$2.73",
       "distance": 7.1
+    },
+    {
+      "name": "Safeway",
+      "address": "121 W Neider Ave, Coeur d'Alene",
+      "price": 2.73,
+      "formatted_price": "$2.73",
+      "distance": 7.0
     },
     {
       "name": "Walmart",
@@ -44,13 +51,6 @@
       "price": 2.87,
       "formatted_price": "$2.87",
       "distance": 5.2
-    },
-    {
-      "name": "76",
-      "address": "1650 W Appleway Ave, Coeur d'Alene",
-      "price": 2.89,
-      "formatted_price": "$2.89",
-      "distance": 6.0
     }
   ]
 }
