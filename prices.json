@@ -1,14 +1,21 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-25 02:00 PM UTC",
+  "updated": "2026-12-26 02:00 PM UTC",
   "stations": [
     {
-      "name": "Costco",
-      "address": "355 E Neider Ave, Coeur d'Alene",
-      "price": 2.73,
-      "formatted_price": "$2.73",
-      "distance": 7.1
+      "name": "Maverik",
+      "address": "6415 North Ramsey Road, Coeur d Alene",
+      "price": 2.72,
+      "formatted_price": "$2.72",
+      "distance": 5.9
+    },
+    {
+      "name": "Maverik",
+      "address": "5525 North Government Way, Coeur d'Alene",
+      "price": 2.72,
+      "formatted_price": "$2.72",
+      "distance": 6.9
     },
     {
       "name": "Safeway",
@@ -18,39 +25,32 @@
       "distance": 7.0
     },
     {
-      "name": "Walmart",
-      "address": "3050 E Mullan Ave, Post Falls",
+      "name": "Circle K",
+      "address": "312 W Haycraft Ave, Coeur d'Alene",
       "price": 2.73,
       "formatted_price": "$2.73",
-      "distance": 1.4
+      "distance": 6.8
     },
     {
-      "name": "Maverik",
-      "address": "5525 North Government Way, Coeur d'Alene",
-      "price": 2.84,
-      "formatted_price": "$2.84",
-      "distance": 6.9
+      "name": "Costco",
+      "address": "355 E Neider Ave, Coeur d'Alene",
+      "price": 2.73,
+      "formatted_price": "$2.73",
+      "distance": 7.1
     },
     {
-      "name": "Liberty",
-      "address": "6902 W Seltice Way, Post Falls",
-      "price": 2.84,
-      "formatted_price": "$2.84",
-      "distance": 4.9
+      "name": "Fred Meyer",
+      "address": "560 W Kathleen Ave, Coeur d'Alene",
+      "price": 2.73,
+      "formatted_price": "$2.73",
+      "distance": 6.6
     },
     {
-      "name": "76",
-      "address": "5632 N 15th St, Coeur d'Alene",
-      "price": 2.85,
-      "formatted_price": "$2.85",
-      "distance": 7.9
-    },
-    {
-      "name": "Jifi Stop",
-      "address": "7785 W Lancaster Rd, Rathdrum",
+      "name": "Local Market Post Falls-Chevro",
+      "address": "4092 E Bogie Drive, Post Falls",
       "price": 2.87,
       "formatted_price": "$2.87",
-      "distance": 5.2
+      "distance": 2.2
     }
   ]
 }
