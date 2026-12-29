@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-28 02:00 PM UTC",
+  "updated": "2026-12-29 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Idaho Potato Drop in Caldwell: What to know before New Year's Eve",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/idaho-potato-drop-in-caldwell-what-know-before-new-years-eve/277-2f60e379-165a-4618-bd92-0f1be0588e71",
+      "published": "2026-12-28T22:37:52+00:00",
+      "time_ago": "15h ago"
+    },
+    {
+      "headline": "Northwest Underwater Heritage Project: Bringing Lake Pend Oreille history to the surface",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/northwest-underwater-heritage-project-bringing-lake-pend-oreille-history-to-the-surface/293-8ce2670a-2fa0-4baa-9a46-337fc458d606",
+      "published": "2026-12-28T19:08:05+00:00",
+      "time_ago": "18h ago"
+    },
+    {
+      "headline": "Bonner County Historical Museum planned expansion moves forward",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/bonner-county-historical-museum-planned-expansion-moves-forward/293-bc5f69e0-b0d0-49a0-ba6b-ba9756f77589",
+      "published": "2026-12-28T18:58:27+00:00",
+      "time_ago": "19h ago"
+    },
     {
       "headline": "Coeur d'Alene High graduate won't allow a diagnosis to keep him from the sky",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/coeur-dalene-high-graduate-wont-allow-a-diagnosis-to-keep-him-from-the-sky/293-ecb14046-f30e-4598-8186-b45829878846",
       "published": "2026-12-26T22:26:02+00:00",
-      "time_ago": "1d ago"
+      "time_ago": "2d ago"
     },
     {
       "headline": "Hayden eyes City Hall expansion",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/hayden-eyes-city-hall-expansion/293-f98d5df2-eb6e-42f5-8bf3-7cfc2ae094b4",
       "published": "2026-12-26T22:05:49+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "headline": "Gaining ground: Shoshone County road crews tackle winter challenges",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/gaining-ground-shoshone-county-road-crews-tackle-winter-challenges/293-6ffbda9c-813d-4f76-8b0e-129e16c073d8",
-      "published": "2026-12-24T20:58:50+00:00",
-      "time_ago": "3d ago"
-    },
-    {
-      "headline": "Former BCSO lieutenant sues county, sheriff, undersheriff over alleged whistleblower retaliation",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/former-bcso-lieutenant-sues-county-sheriff-undersheriff-over-alleged-whistleblower-retaliation/293-d59bce63-8645-438f-9c69-3aece43ea0b0",
-      "published": "2026-12-24T20:51:32+00:00",
-      "time_ago": "3d ago"
-    },
-    {
-      "headline": "Mother charged with manslaughter after child dies from fentanyl overdose at hotel in Coeur d'Alene",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/crime/mother-charged-manslaughter-child-dies-fentanyl-overdose-coeur-dalene/293-bf276aec-0914-4a3d-afda-7a056979ae17",
-      "published": "2026-12-24T19:18:50+00:00",
-      "time_ago": "3d ago"
+      "time_ago": "2d ago"
     }
   ]
 }
