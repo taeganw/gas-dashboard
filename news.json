@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-29 02:00 PM UTC",
+  "updated": "2026-12-30 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Idaho $1,000,000 Raffle: Winning numbers announced for 2026 game",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/lottery/idaho-1-million-raffle-winning-numbers-2026-game/277-f6fa29a4-0d0a-4212-9621-831115705d0e",
+      "published": "2026-12-29T20:25:58+00:00",
+      "time_ago": "17h ago"
+    },
+    {
+      "headline": "Brrr-inging in the new year with annual plunge in Sandpoint",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/brrr-inging-in-the-new-year-with-annual-plunge-in-sandpoint/293-0b4319d7-d791-48f9-8f18-d3f9c8cd1587",
+      "published": "2026-12-29T18:48:44+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "North Idaho school districts hope to benefit from new federal education credit",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/north-idaho-school-districts-hope-to-benefit-from-new-federal-education-credit/293-24806394-d9b8-4c9a-94bf-dc587f43e80b",
+      "published": "2026-12-29T18:23:10+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "Last remaining brown pelican at Lake Coeur d\u2019Alene saved",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/last-remaining-brown-pelican-at-lake-coeur-dalene-saved/293-057643dd-f5ad-4aa7-81bc-117c2605df3e",
+      "published": "2026-12-29T18:15:44+00:00",
+      "time_ago": "19h ago"
+    },
     {
       "headline": "Idaho Potato Drop in Caldwell: What to know before New Year's Eve",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/idaho-potato-drop-in-caldwell-what-know-before-new-years-eve/277-2f60e379-165a-4618-bd92-0f1be0588e71",
       "published": "2026-12-28T22:37:52+00:00",
-      "time_ago": "15h ago"
-    },
-    {
-      "headline": "Northwest Underwater Heritage Project: Bringing Lake Pend Oreille history to the surface",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/northwest-underwater-heritage-project-bringing-lake-pend-oreille-history-to-the-surface/293-8ce2670a-2fa0-4baa-9a46-337fc458d606",
-      "published": "2026-12-28T19:08:05+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Bonner County Historical Museum planned expansion moves forward",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/bonner-county-historical-museum-planned-expansion-moves-forward/293-bc5f69e0-b0d0-49a0-ba6b-ba9756f77589",
-      "published": "2026-12-28T18:58:27+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "headline": "Coeur d'Alene High graduate won't allow a diagnosis to keep him from the sky",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/coeur-dalene-high-graduate-wont-allow-a-diagnosis-to-keep-him-from-the-sky/293-ecb14046-f30e-4598-8186-b45829878846",
-      "published": "2026-12-26T22:26:02+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "headline": "Hayden eyes City Hall expansion",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/hayden-eyes-city-hall-expansion/293-f98d5df2-eb6e-42f5-8bf3-7cfc2ae094b4",
-      "published": "2026-12-26T22:05:49+00:00",
-      "time_ago": "2d ago"
+      "time_ago": "1d ago"
     }
   ]
 }

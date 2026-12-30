@@ -1,7 +1,7 @@
 {
   "center": "83854",
   "radius_miles": 8,
-  "updated": "2026-12-29 02:00 PM UTC",
+  "updated": "2026-12-30 02:00 PM UTC",
   "stations": [
     {
       "name": "Costco",
@@ -18,18 +18,25 @@
       "distance": 7.0
     },
     {
+      "name": "Fred Meyer",
+      "address": "560 W Kathleen Ave, Coeur d'Alene",
+      "price": 2.69,
+      "formatted_price": "$2.69",
+      "distance": 6.6
+    },
+    {
+      "name": "Maverik",
+      "address": "5525 North Government Way, Coeur d'Alene",
+      "price": 2.69,
+      "formatted_price": "$2.69",
+      "distance": 6.9
+    },
+    {
       "name": "Walmart",
       "address": "3050 E Mullan Ave, Post Falls",
       "price": 2.71,
       "formatted_price": "$2.71",
       "distance": 1.4
-    },
-    {
-      "name": "7-Eleven",
-      "address": "114 E Appleway Ave, Coeur d'Alene",
-      "price": 2.72,
-      "formatted_price": "$2.72",
-      "distance": 7.1
     },
     {
       "name": "Mobil",
@@ -44,13 +51,6 @@
       "price": 2.72,
       "formatted_price": "$2.72",
       "distance": 6.8
-    },
-    {
-      "name": "Exxon",
-      "address": "201 W Appleway Ave, Coeur d'Alene",
-      "price": 2.72,
-      "formatted_price": "$2.72",
-      "distance": 7.0
     }
   ]
 }
