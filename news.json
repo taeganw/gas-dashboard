@@ -1,41 +1,41 @@
 {
   "source": "KREM 2 News",
-  "updated": "2026-12-31 02:00 PM UTC",
+  "updated": "2027-01-01 02:00 PM UTC",
   "headlines": [
+    {
+      "headline": "Security breach on Idaho Fish and Game third-party site; multiple states potentially affected",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/security-breach-idaho-fish-and-game-third-party-site-multiple-states-potentially-affected/277-3bb68402-183b-4a53-9084-c64c9e6024dd",
+      "published": "2026-12-31T23:33:25+00:00",
+      "time_ago": "14h ago"
+    },
+    {
+      "headline": "Sandpoint woman wins Appaloosa world championship class",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/sandpoint-woman-wins-appaloosa-world-championship/293-973c04b0-9601-4136-a68a-1115886a3635",
+      "published": "2026-12-31T18:37:19+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "Pat Mitchell recalls how he and four friends started the Coeur d'Alene Polar Bear Plunge",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/pat-mitchell-recalls-first-coeur-dalene-polar-bear-plunge/293-91f767ab-baff-4035-89c6-40176610b110",
+      "published": "2026-12-31T18:16:05+00:00",
+      "time_ago": "19h ago"
+    },
+    {
+      "headline": "Idaho father sentenced to 10 years after infant overdoses on fentanyl",
+      "source": "KREM 2 News",
+      "link": "https://www.krem.com/article/news/local/idaho/idaho-father-sentenced-10-years-after-infant-overdoses-fentanyl/277-34ef53af-3027-4bfa-8f47-094a6ba2d12e",
+      "published": "2026-12-31T14:13:40+00:00",
+      "time_ago": "23h ago"
+    },
     {
       "headline": "A fish, a potato and a gem: Here's how different Idaho cities are ringing in the New Year",
       "source": "KREM 2 News",
       "link": "https://www.krem.com/article/news/local/idaho/a-fish-a-potato-gem-different-idaho-cities-ringing-in-new-year/277-9e1de176-216b-4796-a531-0f691564a62f",
       "published": "2026-12-30T23:52:16+00:00",
-      "time_ago": "14h ago"
-    },
-    {
-      "headline": "Boise man accused of shooting teen in ding-dong-ditch prank pleads not guilty",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/boise-man-accused-shooting-teen-ding-dong-ditch-prank-pleads-not-guilty/277-ffdb3be7-9446-4cc0-8466-ee8acfce8b6c",
-      "published": "2026-12-30T20:56:58+00:00",
-      "time_ago": "17h ago"
-    },
-    {
-      "headline": "It's now faster and easier to get a car title in Idaho, thanks to a new digital system",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/faster-easier-car-title-idaho-new-digital-system/293-9e12a3fa-f5a8-4d26-9104-5e26afbd2304",
-      "published": "2026-12-30T19:21:46+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "headline": "Second suspect arrested in Coeur d'Alene child manslaughter case",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/local/idaho/second-suspect-arrested-in-coeur-dalene-child-manslaughter-case/293-75b0ab6d-2bcd-4bab-9708-481a67c9869b",
-      "published": "2026-12-30T18:55:05+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "headline": "$1 million Idaho lottery ticket sold in Bonner County",
-      "source": "KREM 2 News",
-      "link": "https://www.krem.com/article/news/lottery/1-million-lottery-ticket-sold-bonner-county/293-92b15511-b706-4fa3-a48c-71595c8a7d5c",
-      "published": "2026-12-30T18:46:24+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "1d ago"
     }
   ]
 }
