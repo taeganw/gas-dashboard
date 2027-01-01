@@ -9,7 +9,7 @@ and `publish.sh` refresh `prices.json`, `news.json`, `trends.json`, `history.jso
 - Don't push from here unless asked; `publish.sh` is the supported path. Back up `history.json` before changing its schema.
 - Dependencies are pinned in `scripts/requirements.txt` (py_gasbuddy, aiohttp); add new ones there. Keep network calls bounded with timeouts and
   tolerate source failures (keep the last good data).
-- FlareSolverr runs as the `gas-dashboard-flaresolverr` container (started by hand). Known-good image:
+- FlareSolverr runs as the `gas-dashboard-flaresolverr` container, created by `scripts/flaresolverr.sh`. Known-good image:
   `ghcr.io/flaresolverr/flaresolverr@sha256:139dfee1c6f89249c8d665d1333a42e8ec74ec0a86bc6bb1c8461e10d3a66a47`; recreate it from that digest, not `:latest`.
 - Prices older than a day are labelled on the page; older than two days, `publish.sh` emails through `$NOTIFY_CMD` (default `~/scripts/notify.py`).
 - Tests: `.venv/bin/python -m unittest discover -s tests` (offline).
