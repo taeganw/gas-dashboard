@@ -12,6 +12,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from string import Template
 
+from fileio import write_atomic
+
 ROOT = Path(__file__).resolve().parent.parent
 HISTORY_JSON = ROOT / "history.json"
 TRENDS_JSON = ROOT / "trends.json"
@@ -32,10 +34,15 @@ ROW_TEMPLATE = Template(
 )
 
 
+MAX_GAP_DAYS = 3
+
+
 def closest_on_or_before(history, target_date):
     # history is sorted ascending by date, so the last match is the closest
     # day on or before target_date.
-    candidates = [h for h in history if h["date"] <= target_date]
+    # A day much older than the target is a gap in the data, not a comparison.
+    earliest = (datetime.strptime(target_date, "%Y-%m-%d") - timedelta(days=MAX_GAP_DAYS)).strftime("%Y-%m-%d")
+    candidates = [h for h in history if earliest <= h["date"] <= target_date]
     return candidates[-1] if candidates else None
 
 
@@ -78,14 +85,14 @@ def render_html(current_price, trends, updated_at):
     rows_html = "".join(
         ROW_TEMPLATE.substitute(
             label=t["label"],
-            compare=f"vs ${t['compare_price']:.2f} on {t['compare_date']}" if t["available"] else "collecting history",
+            compare=f"vs ${t['compare_price']:.2f} on {t['compare_date']}" if t["available"] else "no price for that date",
             change=format_change(t),
         )
         for t in trends
     )
     template = Template(TEMPLATE_HTML.read_text())
     html = template.substitute(rows=rows_html, updated=updated_at, current=f"${current_price:.2f}")
-    OUTPUT_HTML.write_text(html)
+    write_atomic(OUTPUT_HTML, html)
 
 
 def main():
@@ -104,7 +111,7 @@ def main():
 
     updated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %I:%M %p UTC")
 
-    TRENDS_JSON.write_text(
+    write_atomic(TRENDS_JSON, 
         json.dumps({"updated": updated_at, "current_price": current_price, "trends": trends}, indent=2)
     )
     render_html(current_price, trends, updated_at)

@@ -1,6 +1,6 @@
 """Fetch nearby gas prices and render the static dashboard page.
 
-Run daily by .github/workflows/update-prices.yml. Queries GasBuddy's public
+Run daily by scripts/publish.sh from cron. Queries GasBuddy's public
 GraphQL endpoint via py-gasbuddy (no API key), picks the 4 cheapest regular
 stations within a radius of CENTER, writes prices.json, and bakes the
 result into index.html so the page needs no client-side JS to display
@@ -31,6 +31,7 @@ from string import Template
 from py_gasbuddy import GasBuddy
 
 import geo
+from fileio import write_atomic
 
 CENTER = "83854"  # zipcode or free-form address, e.g. "355 E Neider Ave, Coeur d'Alene, ID"
 RADIUS_MILES = 8  # wide enough to reach the Costco in Coeur d'Alene (~7mi away)
@@ -150,7 +151,7 @@ def record_history(date_str, price):
     history = [h for h in history if h["date"] != date_str]
     history.append({"date": date_str, "price": price})
     history.sort(key=lambda h: h["date"])
-    HISTORY_JSON.write_text(json.dumps(history, indent=2))
+    write_atomic(HISTORY_JSON, json.dumps(history, indent=2))
 
 
 def render_html(stations, updated_at):
@@ -165,7 +166,7 @@ def render_html(stations, updated_at):
     )
     template = Template(TEMPLATE_HTML.read_text())
     html = template.substitute(rows=rows_html, updated=updated_at)
-    OUTPUT_HTML.write_text(html)
+    write_atomic(OUTPUT_HTML, html)
 
 
 def main():
@@ -179,7 +180,7 @@ def main():
     updated_at = now.strftime("%Y-%m-%d %I:%M %p UTC")
     record_history(now.strftime("%Y-%m-%d"), stations[0]["price"])
 
-    PRICES_JSON.write_text(
+    write_atomic(PRICES_JSON, 
         json.dumps(
             {
                 "center": CENTER,

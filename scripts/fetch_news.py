@@ -23,6 +23,8 @@ from urllib.request import Request, urlopen
 from urllib.error import URLError
 from zoneinfo import ZoneInfo
 
+from fileio import write_atomic
+
 FEED_URL = "https://www.krem.com/feeds/syndication/rss/news/local/idaho"
 SOURCE_NAME = "KREM 2 News"
 LOCAL_TZ = ZoneInfo("America/Los_Angeles")  # Kootenai County, ID observes Pacific Time
@@ -124,7 +126,7 @@ def render_html(headlines, updated_at):
     )
     template = Template(TEMPLATE_HTML.read_text())
     output = template.substitute(rows=rows_html, updated=updated_at)
-    OUTPUT_HTML.write_text(output)
+    write_atomic(OUTPUT_HTML, output)
 
 
 def main():
@@ -136,7 +138,7 @@ def main():
 
     updated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %I:%M %p UTC")
 
-    NEWS_JSON.write_text(
+    write_atomic(NEWS_JSON, 
         json.dumps({"source": SOURCE_NAME, "updated": updated_at, "headlines": headlines}, indent=2)
     )
     render_html(headlines, updated_at)
